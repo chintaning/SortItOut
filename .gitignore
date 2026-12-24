@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+*.swp
+
+# SwiftPM & Xcode
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+
+# Build output
+build/
+
+# Reference copy imported during merge
+BaseIt/
